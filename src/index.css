@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b0c0f;
+    color: #f3efe8;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Range slider styling for garage & time controls */
+input[type="range"].oz-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.14);
+  height: 4px;
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"].oz-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #e59a38;
+  cursor: pointer;
+  border: 1px solid #0b0c0f;
+}
+
+input[type="range"].oz-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #e59a38;
+  cursor: pointer;
+  border: 1px solid #0b0c0f;
+}
+
+/* Subtle custom scrollbar inside drawers */
+.oz-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.oz-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.oz-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 2px;
+}
